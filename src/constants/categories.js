@@ -1,0 +1,23 @@
+export const CATEGORIES = [
+  { id: "perforators", label: "Перфоратори та відбійні молотки" },
+  { id: "drills", label: "Дрилі, шуруповерти та гайковерти" },
+  { id: "grinders", label: "Шліфувальні та полірувальні машини" },
+  { id: "saws", label: "Пилки та різаки" },
+  { id: "tile-tools", label: "Плиткорізи та інструменти для плитки" },
+  { id: "welders", label: "Зварювальне обладнання" },
+  { id: "compressors", label: "Компресори та пневмоінструмент" },
+  { id: "vacuum", label: "Будівельні пилососи" },
+  { id: "pressure-washers", label: "Мийки високого тиску" },
+  { id: "measuring", label: "Вимірювальні інструменти та нівеліри" },
+  { id: "ladders", label: "Драбини, риштування та вишки-тури" },
+  { id: "concrete", label: "Бетономішалки та віброобладнання" },
+  { id: "painting", label: "Інструменти для штукатурки та фарбування" },
+  { id: "floor-tools", label: "Інструменти для підлоги" },
+  { id: "heaters", label: "Опалювальне та осушувальне обладнання" },
+  { id: "generators", label: "Генератори та електростанції" },
+  { id: "garden", label: "Садова техніка" },
+  { id: "plumbing", label: "Сантехнічний інструмент" },
+  { id: "lifting", label: "Вантажопідйомне обладнання" },
+  { id: "hand-tools", label: "Ручний інструмент та набори" },
+];
+export const CATEGORY_IDS = CATEGORIES.map(c => c.id);
